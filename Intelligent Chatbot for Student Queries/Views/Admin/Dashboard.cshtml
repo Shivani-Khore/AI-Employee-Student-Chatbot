@@ -1,0 +1,22 @@
+﻿<canvas id="questionsChart" width="400" height="200"></canvas>
+
+<script>
+    var ctx = document.getElementById('questionsChart').getContext('2d');
+    var questionsChart = new Chart(ctx, {
+        type: 'bar', // bar, line, pie, etc.
+        data: {
+            labels: ["Login Issue", "Password Reset", "AI Question"], // example
+            datasets: [{
+                label: 'Number of Queries',
+                data: [10, 5, 7], // example counts
+                backgroundColor: 'rgba(54, 162, 235, 0.5)'
+            }]
+        },
+        options: {
+            responsive: true,
+            scales: {
+                y: { beginAtZero: true }
+            }
+        }
+    });
+</script>
